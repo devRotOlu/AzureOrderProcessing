@@ -1,0 +1,12 @@
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/bin/Debug/net8.0/OrderProcessing.Domain.deps.json
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/bin/Debug/net8.0/OrderProcessing.Domain.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/bin/Debug/net8.0/OrderProcessing.Domain.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.AssemblyInfoInputs.cache
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.AssemblyInfo.cs
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.csproj.CoreCompileInputs.cache
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.sourcelink.json
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/refint/OrderProcessing.Domain.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/OrderProcessing.Domain.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/obj/Debug/net8.0/ref/OrderProcessing.Domain.dll

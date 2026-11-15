@@ -1,0 +1,16 @@
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/bin/Debug/net8.0/OrderProcessing.Application.deps.json
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/bin/Debug/net8.0/OrderProcessing.Application.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/bin/Debug/net8.0/OrderProcessing.Application.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/bin/Debug/net8.0/OrderProcessing.Domain.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/bin/Debug/net8.0/OrderProcessing.Domain.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.csproj.AssemblyReference.cache
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.AssemblyInfoInputs.cache
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.AssemblyInfo.cs
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.csproj.CoreCompileInputs.cache
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.sourcelink.json
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderPro.D38CDE08.Up2Date
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/refint/OrderProcessing.Application.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/OrderProcessing.Application.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/obj/Debug/net8.0/ref/OrderProcessing.Application.dll
