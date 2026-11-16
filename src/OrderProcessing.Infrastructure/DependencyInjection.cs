@@ -1,0 +1,38 @@
+
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using OrderProcessing.Application.Abstractions.Persistence;
+using OrderProcessing.Infrastructure.Persistence;
+using OrderProcessing.Infrastructure.Persistence.Repositories;
+
+namespace OrderProcessing.Infrastructure;
+
+public static class DependencyInjection
+{
+    public static IServiceCollection AddInfrastructure(
+        this IServiceCollection services,
+        IConfiguration configuration)
+    {
+        var connectionString =
+            configuration.GetConnectionString("OrderProcessing");
+
+        if (string.IsNullOrWhiteSpace(connectionString))
+        {
+            throw new InvalidOperationException(
+                "OrderProcessing connection string is missing.");
+        }
+
+        services.AddDbContext<OrderProcessingDbContext>(options =>
+            options.UseSqlServer(connectionString));
+
+        services.AddScoped<ICustomerRepository, CustomerRepository>();
+        services.AddScoped<IProductRepository, ProductRepository>();
+        services.AddScoped<IOrderRepository, OrderRepository>();
+
+        services.AddScoped<IUnitOfWork>(provider =>
+            provider.GetRequiredService<OrderProcessingDbContext>());
+
+        return services;
+    }
+}
