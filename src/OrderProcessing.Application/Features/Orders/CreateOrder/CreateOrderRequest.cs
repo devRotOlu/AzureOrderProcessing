@@ -1,11 +1,15 @@
 namespace OrderProcessing.Application.Features.Orders.CreateOrder;
 
-public record CreateOrderRequest(
-    Guid CustomerId,
-    IReadOnlyCollection<CreateOrderItemRequest> Items
-);
+public class CreateOrderRequest
+{
+    public Guid CustomerId { get; set; }
 
-public record CreateOrderItemRequest(
-    Guid ProductId,
-    int Quantity
-);
+    public List<CreateOrderItemRequest> Items { get; set; } = new();
+}
+
+public class CreateOrderItemRequest
+{
+    public Guid ProductId { get; set; }
+
+    public int Quantity { get; set; }
+}

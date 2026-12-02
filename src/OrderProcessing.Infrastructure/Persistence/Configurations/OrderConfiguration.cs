@@ -27,13 +27,12 @@ public class OrderConfiguration : IEntityTypeConfiguration<Order>
             .HasForeignKey(o => o.CustomerId)
             .OnDelete(DeleteBehavior.Restrict);
 
-        builder.HasMany<OrderItem>("_items")
-            .WithOne()
-            .HasForeignKey(item => item.OrderId)
-            .OnDelete(DeleteBehavior.Cascade);
-
-        builder.Navigation("_items")
-            .UsePropertyAccessMode(PropertyAccessMode.Field);
+        builder.HasMany(o => o.Items)
+        .WithOne()
+        .HasForeignKey(item => item.OrderId)
+        .OnDelete(DeleteBehavior.Cascade)
+        .Metadata.PrincipalToDependent!.SetPropertyAccessMode(
+            PropertyAccessMode.Field);
     }
 }
 
