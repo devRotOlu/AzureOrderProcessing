@@ -102,3 +102,5 @@
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.genruntimeconfig.cache
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/ref/OrderProcessing.UnitTests.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Contracts.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Contracts.pdb

@@ -8,10 +8,19 @@
     ".NETCoreApp,Version=v8.0": {
       "OrderProcessing.Application/1.0.0": {
         "dependencies": {
+          "OrderProcessing.Contracts": "1.0.0",
           "OrderProcessing.Domain": "1.0.0"
         },
         "runtime": {
           "OrderProcessing.Application.dll": {}
+        }
+      },
+      "OrderProcessing.Contracts/1.0.0": {
+        "runtime": {
+          "OrderProcessing.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       },
       "OrderProcessing.Domain/1.0.0": {
@@ -26,6 +35,11 @@
   },
   "libraries": {
     "OrderProcessing.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OrderProcessing.Contracts/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

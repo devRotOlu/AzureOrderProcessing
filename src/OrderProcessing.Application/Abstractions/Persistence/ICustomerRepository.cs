@@ -8,3 +8,4 @@ public interface ICustomerRepository
         Guid customerId,
         CancellationToken cancellationToken = default);
 }
+

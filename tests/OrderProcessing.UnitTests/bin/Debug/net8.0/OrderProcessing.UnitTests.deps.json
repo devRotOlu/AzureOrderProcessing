@@ -345,10 +345,19 @@
       },
       "OrderProcessing.Application/1.0.0": {
         "dependencies": {
+          "OrderProcessing.Contracts": "1.0.0",
           "OrderProcessing.Domain": "1.0.0"
         },
         "runtime": {
           "OrderProcessing.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "OrderProcessing.Contracts/1.0.0": {
+        "runtime": {
+          "OrderProcessing.Contracts.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -455,6 +464,11 @@
       "hashPath": "xunit.extensibility.execution.2.5.3.nupkg.sha512"
     },
     "OrderProcessing.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OrderProcessing.Contracts/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

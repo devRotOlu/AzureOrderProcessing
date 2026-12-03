@@ -1,6 +1,7 @@
+using OrderProcessing.Application.Abstractions.Messaging;
 using OrderProcessing.Application.Abstractions.Persistence;
+using OrderProcessing.Contracts;
 using OrderProcessing.Domain.Entities;
-using OrderProcessing.Domain.Enums;
 
 namespace OrderProcessing.Application.Features.Orders.CreateOrder;
 
@@ -10,17 +11,20 @@ public class CreateOrderService
     private readonly IProductRepository _productRepository;
     private readonly IOrderRepository _orderRepository;
     private readonly IUnitOfWork _unitOfWork;
+    private readonly IOutbox _outbox;
 
     public CreateOrderService(
         ICustomerRepository customerRepository,
         IProductRepository productRepository,
         IOrderRepository orderRepository,
-        IUnitOfWork unitOfWork)
+        IUnitOfWork unitOfWork,
+        IOutbox outbox)
     {
         _customerRepository = customerRepository;
         _productRepository = productRepository;
         _orderRepository = orderRepository;
         _unitOfWork = unitOfWork;
+        _outbox = outbox;
     }
 
     public async Task<CreateOrderResponse> ExecuteAsync(
@@ -81,8 +85,22 @@ public class CreateOrderService
             order.AddItem(product, item.Quantity);
         }
 
-        // 5. Persist the order
+        // 5. Persist the order and stage its event in the outbox
         await _orderRepository.AddAsync(order, cancellationToken);
+
+        _outbox.Enqueue(new OrderCreatedEvent(
+            EventId: Guid.NewGuid(),
+            OccurredAtUtc: DateTime.UtcNow,
+            OrderId: order.Id,
+            CustomerId: order.CustomerId,
+            TotalAmount: order.TotalAmount,
+            Items: order.Items
+                .Select(item => new OrderCreatedItem(
+                    item.ProductId,
+                    item.ProductName,
+                    item.UnitPrice,
+                    item.Quantity))
+                .ToList()));
 
         await _unitOfWork.SaveChangesAsync(cancellationToken);
 

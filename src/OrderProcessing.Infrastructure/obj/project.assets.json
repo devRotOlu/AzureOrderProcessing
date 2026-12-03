@@ -1487,6 +1487,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "OrderProcessing.Contracts": "1.0.0",
           "OrderProcessing.Domain": "1.0.0"
         },
         "compile": {
@@ -1494,6 +1495,16 @@
         },
         "runtime": {
           "bin/placeholder/OrderProcessing.Application.dll": {}
+        }
+      },
+      "OrderProcessing.Contracts/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/OrderProcessing.Contracts.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/OrderProcessing.Contracts.dll": {}
         }
       },
       "OrderProcessing.Domain/1.0.0": {
@@ -3986,6 +3997,11 @@
       "type": "project",
       "path": "../OrderProcessing.Application/OrderProcessing.Application.csproj",
       "msbuildProject": "../OrderProcessing.Application/OrderProcessing.Application.csproj"
+    },
+    "OrderProcessing.Contracts/1.0.0": {
+      "type": "project",
+      "path": "../OrderProcessing.Contracts/OrderProcessing.Contracts.csproj",
+      "msbuildProject": "../OrderProcessing.Contracts/OrderProcessing.Contracts.csproj"
     },
     "OrderProcessing.Domain/1.0.0": {
       "type": "project",
