@@ -5,6 +5,8 @@ using Microsoft.Extensions.DependencyInjection;
 using OrderProcessing.Application.Abstractions.Persistence;
 using OrderProcessing.Infrastructure.Persistence;
 using OrderProcessing.Infrastructure.Persistence.Repositories;
+using Azure.Messaging.ServiceBus;
+using OrderProcessing.Infrastructure.Messaging;
 
 namespace OrderProcessing.Infrastructure;
 
@@ -32,6 +34,21 @@ public static class DependencyInjection
 
         services.AddScoped<IUnitOfWork>(provider =>
             provider.GetRequiredService<OrderProcessingDbContext>());
+
+        var serviceBusSection = configuration
+            .GetSection(ServiceBusOptions.SectionName);
+
+        services.Configure<ServiceBusOptions>(serviceBusSection);
+
+        var serviceBusConnectionString = serviceBusSection.Get<ServiceBusOptions>()?.ConnectionString;
+
+        if (!string.IsNullOrWhiteSpace(serviceBusConnectionString))
+        {
+            services.AddSingleton(
+                _ => new ServiceBusClient(serviceBusConnectionString));
+
+            services.AddHostedService<OutboxPublisherService>();
+        }
 
         return services;
     }

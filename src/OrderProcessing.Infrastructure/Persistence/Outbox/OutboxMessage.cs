@@ -38,4 +38,20 @@ public class OutboxMessage
         Payload = payload;
         OccurredAtUtc = occurredAtUtc;
     }
+
+    public void MarkProcessed(DateTime processedAtUtc)
+    {
+        Attempts++;
+        ProcessedAtUtc = processedAtUtc;
+        LastError = null;
+    }
+
+    public void MarkFailed(string error)
+    {
+        Attempts++;
+
+        LastError = error.Length > 2000
+            ? error[..2000]
+            : error;
+    }
 }

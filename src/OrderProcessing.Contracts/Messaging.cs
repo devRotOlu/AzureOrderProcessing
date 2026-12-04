@@ -12,3 +12,8 @@ public static class ContractJson
     public static readonly JsonSerializerOptions Options =
         new(JsonSerializerDefaults.Web);
 }
+
+public static class MessagingNames
+{
+    public const string OrderEventsTopic = "order-events";
+}

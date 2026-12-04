@@ -338,6 +338,9 @@
               "/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/OrderProcessing.Application.csproj": {
                 "projectPath": "/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Application/OrderProcessing.Application.csproj"
               },
+              "/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Contracts/OrderProcessing.Contracts.csproj": {
+                "projectPath": "/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Contracts/OrderProcessing.Contracts.csproj"
+              },
               "/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/OrderProcessing.Domain.csproj": {
                 "projectPath": "/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Domain/OrderProcessing.Domain.csproj"
               }
@@ -360,6 +363,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Azure.Messaging.ServiceBus": {
+              "target": "Package",
+              "version": "[7.21.0, )"
+            },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",

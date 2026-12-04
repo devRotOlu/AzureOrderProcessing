@@ -1,4 +1,7 @@
 
+using Microsoft.EntityFrameworkCore;
+using OrderProcessing.Domain.Entities;
+using OrderProcessing.Infrastructure.Persistence;
 
 namespace OrderProcessing.API.Data;
 

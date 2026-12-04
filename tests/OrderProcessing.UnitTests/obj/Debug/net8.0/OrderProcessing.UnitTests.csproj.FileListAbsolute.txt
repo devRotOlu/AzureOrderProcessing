@@ -87,9 +87,11 @@
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/zh-Hant/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/zh-Hant/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Application.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Contracts.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Domain.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Domain.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Application.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Contracts.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.csproj.AssemblyReference.cache
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.GeneratedMSBuildEditorConfig.editorconfig
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.AssemblyInfoInputs.cache
@@ -102,5 +104,3 @@
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/OrderProcessing.UnitTests.genruntimeconfig.cache
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/obj/Debug/net8.0/ref/OrderProcessing.UnitTests.dll
-/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Contracts.dll
-/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/tests/OrderProcessing.UnitTests/bin/Debug/net8.0/OrderProcessing.Contracts.pdb

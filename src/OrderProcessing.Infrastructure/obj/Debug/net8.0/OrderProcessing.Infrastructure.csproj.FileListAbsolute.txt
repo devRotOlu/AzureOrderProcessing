@@ -1,10 +1,13 @@
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Infrastructure.deps.json
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Infrastructure.runtimeconfig.json
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Infrastructure.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Infrastructure.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Application.dll
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Contracts.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Domain.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Domain.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Application.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Contracts.pdb
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/OrderProcessing.Infrastructure.csproj.AssemblyReference.cache
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/OrderProcessing.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/OrderProcessing.Infrastructure.AssemblyInfoInputs.cache
@@ -15,8 +18,5 @@
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/OrderProcessing.Infrastructure.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/refint/OrderProcessing.Infrastructure.dll
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/OrderProcessing.Infrastructure.pdb
-/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/ref/OrderProcessing.Infrastructure.dll
-/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Infrastructure.runtimeconfig.json
 /Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/OrderProcessing.Infrastructure.genruntimeconfig.cache
-/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Contracts.dll
-/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/bin/Debug/net8.0/OrderProcessing.Contracts.pdb
+/Users/olumiderotimi/Desktop/azure_projects/AzureOrderProcessing/src/OrderProcessing.Infrastructure/obj/Debug/net8.0/ref/OrderProcessing.Infrastructure.dll
